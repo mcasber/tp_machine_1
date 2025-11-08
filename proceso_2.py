@@ -75,4 +75,4 @@ print('\nFin de proceso_2.py')
 
 #Llamar al otro script para levantar un proceso
 print('----------> Iniciando Preparación Final de Datos para el modelo')
-subprocess.Popen(['python', r'C:\Users\Mariano\Desktop\TP_DecisionTreeRegressor\proceso_3.py'])
+subprocess.Popen(['python', r'C:\Users\Mariano\Desktop\tp_machine_1\proceso_3.py'])

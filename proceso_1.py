@@ -32,7 +32,7 @@ if __name__=='__main__':
 
             # Llamar al otro script para levantar un proceso
             print('----------> Iniciando script de consolidado de datos...')
-            subprocess.Popen(['python', r'C:\Users\Mariano\Desktop\Modelo_pruebas\proceso_2.py'])
+            subprocess.Popen(['python', r'C:\Users\Mariano\Desktop\tp_machine_1\proceso_2.py'])
         except Exception as e:
             # Captura errores en la escritura del archivo
             print(f'Fallo algo al guardar los archivos CSV: {e}')

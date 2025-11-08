@@ -60,4 +60,4 @@ print('\nFin de preparacion de datos')
 
 '''EL TRAIN TEST DEL ARBOL SE REALIZARA DESDE EL NOTEBOOK/COLAB EN UN PRINCIPIO'''
 #print('----------> Iniciando entrenamiento del modelo')
-#subprocess.Popen(['python', r'C:\Users\Mariano\Desktop\Modelo_pruebas\proceso_4_modelo.py'])
+#subprocess.Popen(['python', r'C:\Users\Mariano\Desktop\tp_machine_1\proceso_4.py'])

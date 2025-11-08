@@ -6,6 +6,8 @@ Este proyecto tiene como objetivo desarrollar un modelo de Machine Learning para
 ## Origen de los Datos
 Los datos utilizados en este análisis provienen de un archivo CSV llamado `datos_listos_para_modelo.csv`, cargado desde Google Drive (`/content/drive/MyDrive/Datasets/datos_listos_para_modelo.csv`). Este dataset incluye información sobre la fecha, el precio del dólar y el valor de la UVA.
 
+Nota: `datos_listos_para_modelo.csv` es generado por medio de una serie de procesos de script de python relacionados que se encuentran en este repositorio, y la información de las variables es obtenida por medio de un proceso de websraping.
+
 ## Metodología
 El proyecto se desarrolló siguiendo los siguientes pasos:
 
